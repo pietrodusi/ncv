@@ -20,6 +20,7 @@ import ChiaraPescatori from '../public/team/ChiaraPescatori.webp'
 import MargheritaGarosi from '../public/team/MargheritaGarosi.webp'
 import SilviaPorcelli from '../public/team/SilviaPorcelli.webp'
 import ChiaraCappellini from '../public/team/ChiaraCappellini.webp'
+import GiuseppeBartoletta from '../public/team/GiuseppeBartoletta.webp'
 
 import placeholder from '../public/team/LOGO DEFINITIVO-09.webp'
 
@@ -84,7 +85,7 @@ const teamData = [
     id: 8,
     name: "Dott. Giuseppe Bartoletta",
     position: "Veterinario",
-    image: placeholder,
+    image: GiuseppeBartoletta,
     description: "Ortopedia",
   },
   {
